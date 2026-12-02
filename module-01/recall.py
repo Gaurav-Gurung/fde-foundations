@@ -38,3 +38,43 @@
 #       print(f"Your subscipiton total is {normal_sub}")
 #    else:
 #       print(f"20% off for 60+ so your subscription total is {disc}")   
+
+
+
+# -------------------- Chapter 8 recall -------------------
+
+# Recall: 10 minutes, blank page, no looking:
+# 1. cart = ["tea", "samosa"]. Write the lines to print the first item, print the last item using -1, 
+# and add "coffee". What does x = cart.append("coffee") put in x?
+
+# cart = ["tea", "samosa"]
+# print(cart[0])
+# print(cart[-1])
+# cart.append("coffee")
+# x = cart.append("coffee")
+
+# What does x = cart.append("coffee") put in x? - Nothing, it will show None because append doesn't return anything.
+
+
+
+# 2. Show 554.2525 with 2 decimals both ways. Which gives a number, and which gives text?
+
+# print(round(554.2525, 2)) # gives a number
+# print(f"{554.2525:.2f}") # gives text
+
+# 3. A loop needs to print 1. Ravi - 78 - Pass for each student.
+#  Why do you store "Pass" in a variable instead of printing it straight away?
+
+# We store it in a variable to check if the student has passed or failed based on another condition we set for passing marks.
+
+
+# 4. For items = ["tea", "samosa", "coffee"], what values does i take in for i in range(len(items)):? 
+# What is items[i] in the second round?
+
+# i takes the number value like counting, in the second round i will be samosa.
+
+
+
+# 5. What do "tea" in cart and "pizza" not in cart give?
+
+# tea in cart will be true and pizza false and based on it we can use it in if statements to check if the item is in the cart or not.
