@@ -1,14 +1,14 @@
-# stock = {"tea": 10, "samosa": 0}
-# print(stock["tea"])
-# print(stock.get("coffee"))
-# print(stock.get("coffee", 0))
-# stock["tea"] = 15
-# stock["coffee"] = 5
-# print(len(stock))
-# del stock["samosa"]
-# print(stock)
-# print("samosa" in stock)
-# print(stock["samosa"])
+stock = {"tea": 10, "samosa": 0}
+print(stock["tea"])
+print(stock.get("coffee"))
+print(stock.get("coffee", 0))
+stock["tea"] = 15
+stock["coffee"] = 5
+print(len(stock))
+del stock["samosa"]
+print(stock)
+print("samosa" in stock)
+print(stock["samosa"])
 
 # Task A: stock report
 
