@@ -636,3 +636,117 @@ def add_gst(amount):
 #         delete_contacts()
     
 
+# with open ("text.txt", "w", encoding="utf-8") as file:
+#     file.write("Helllo Mr. Gurung, how are you doing today?\n")
+#     file.write("Hey Jarvis I'm great!\n")
+# print("Saved!\n") 
+
+# with open ("text.txt", "a", encoding="utf-8") as file:
+#     file.write("Third Line\n")
+
+# with open ("text.txt", "a", encoding="utf-8") as file:
+#     file.write("Forth Line\n")
+
+# with open ("text.txt", "r", encoding="utf-8") as file:
+#     for line in file:
+#         print(f"[{line.strip()}]")
+
+# contacts = {"Gaurav": "9874563210", "Maneni": "3214569870", "Momo": "852741963", "Chow": "654789321" }
+
+
+# with open ("contacts_test.txt", "w", encoding="utf-8") as file:
+#     for name, phone in contacts.items():
+#         file.write(f"{name}, {phone }\n")    
+
+# with open ("contacts_test.txt", "r", encoding="utf-8") as file:
+#     for line in file:
+#         parts = line.strip().split(",")
+#         contacts [parts[0]] = [parts[1]]
+#     print(contacts) 
+
+# marks = {"Ravi": 78, "Asha": 92}
+
+# with open ("marks.txt", "w", encoding="utf-8") as file:
+#     for name, mark in marks.items():
+#         file.write(f"{name}, {mark}\n")
+
+# loaded = {}
+
+# with open ("marks.txt", "r", encoding="utf-8") as file:
+#     for line in file:
+#         parts = line.strip().split(",")
+#         loaded [parts[0]] = parts[1]
+# print(loaded)
+# print(loaded ["Ravi"] + loaded ["Asha"])  
+
+
+# 9.7 Practice
+# We do: fill the blanks so the program keeps asking until a valid price is typed.
+# while True:
+#     ____:
+#         price = float(input("Price: "))
+#         ____
+#     except ____:
+#         print("Please type a number like 49.50")
+# print(f"Price saved: {price:.2f}")
+# 
+# You do:
+# 
+# 1.  Diary: ask for a line of text and append it to diary.txt (one entry per line). 
+# Run it three times, then write a second program that prints every entry numbered from 1.
+# 
+# 2.  Expense log: ask for amounts until 0 (use Step 9I so letters don't crash it), append each to expenses.txt, then read the file back and print the total.
+# 3.  The Module 1 test: with this book closed, build Step 9M from an empty file, one function at a time, running after each.
+
+
+# while True:
+#     try:
+#         price = float(input("Price: "))
+#         break
+#     except ValueError:
+#         print("Please type a number like 49.50")
+# print(f"Price saved: {price:.2f}")
+
+
+# entry = input("Diary Input: ").strip().title()
+
+# with open ("diary_new.txt", "a", encoding="utf-8") as file:
+#     file.write(f"{entry}\n")
+# print("Saved.")
+
+
+# number = 0
+
+# with open ("diary_new.txt", "r", encoding="utf-8") as file:
+#     for line in file:
+#         content = line
+#         number += 1
+#         print(f"{number}. {line}")
+
+# 2.  Expense log: ask for amounts until 0 (use Step 9I so letters don't crash it), 
+# append each to expenses.txt, then read the file back and print the total.
+
+
+while True:
+    try:
+        user_input = float(input("Enter a amount for expense calculation or 0 to quit: "))
+        if user_input == 0:
+                print("Goodbye!")
+                break
+        with open ("expenses.txt", "a", encoding="utf-8") as file:
+            file.write(f"{user_input:.2f}\n")
+            print("Expenses added")
+    except ValueError:
+        print("Values cannot be words.")
+
+total = 0
+
+try:
+    with open ("expenses.txt", "r", encoding="utf-8") as file:
+        for line in file:
+            total += float(line.strip())
+except FileNotFoundError:
+    print("No expenses saved yet.")
+print(f"Total expense {total}")
+
+# 3.  The Module 1 test: with this book closed, build Step 9M from an empty file, one function at a time, running after each.

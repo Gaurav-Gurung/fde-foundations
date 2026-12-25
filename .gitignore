@@ -1,0 +1,5 @@
+# data files that programs create when they run
+*.txt
+
+# Python's cache folder
+__pycache__/
