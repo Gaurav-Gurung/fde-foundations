@@ -3,3 +3,6 @@
 
 # Python's cache folder
 __pycache__/
+
+# secrets: never upload
+.env 
